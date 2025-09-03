@@ -9,7 +9,6 @@
   * [Sprint 3][sprint3]
   * [Sprint 4][sprint4]
   * [Sprint 5][sprint5]
-  * [Sprint 6][sprint6]
 
 [home]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Home
 [sprints]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint
