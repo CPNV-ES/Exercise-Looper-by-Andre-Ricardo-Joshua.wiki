@@ -1,4 +1,4 @@
-le sprint 0 sert mettre en place l'environnement de travail chez tous les développeurs. C'est à ce moment là où l'on discute du déroulement du projet, notre approche et les technologies qui seront utilisées.
+Le sprint 0 sert mettre en place l'environnement de travail chez tous les développeurs. C'est à ce moment là où l'on discute du déroulement du projet, notre approche et les technologies qui seront utilisées.
 
 L'équipe à décider de réaliser plusieurs sprint de courte durée (1 semaine) afin de pouvoir pratiquer et de s'améliorer sur la gestion de projet.
 
