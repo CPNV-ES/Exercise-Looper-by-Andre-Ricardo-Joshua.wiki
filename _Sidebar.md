@@ -2,6 +2,7 @@
 * [Home][home]
 * [Installation manual][inst-manual]
 * [Utilisation manual][util-manual]
+* [Doc Custom Routing framework][doc-frame]
 * [Sprints][sprints]
   * [Sprint 0][sprint0]
   * [Sprint 1][sprint1]
@@ -14,6 +15,7 @@
 [sprints]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint
 [inst-manual]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Installation-manual
 [util-manual]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Utilisation-manual
+[doc-frame]: https://github.com/CPN-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Custom-Routing-System
 [sprint0]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-0
 [sprint1]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-1
 [sprint2]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-2
