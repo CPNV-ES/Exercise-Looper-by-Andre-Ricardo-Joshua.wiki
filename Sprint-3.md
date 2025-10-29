@@ -18,5 +18,7 @@ Un étudiant doit être capable de répondre à un exercice et de remplir les qu
 * Respect des conventions de commits 1.0.0
 * Le code ainsi que les commentaires sont réalisé en anglais.
 
-## rétrospective :
+## Review de Sprint :
+
+## Rétrospective :
 
