@@ -21,8 +21,3 @@ Pouvoir créer des exercices contenant une ou plusieurs questions.
 * Prise de note en format informatique lors des réunions avec le client (gain de temps).
 * La fonctionnalité pour supprimer un champ sur la page de création d'exercice ne fonctionne pas (à corriger pour le prochain sprint).
 Demander à M.Hurnier les objectifs du projet pour l'aspect programmation.
-
-## Rétrospective :
-
-* Faire attention à la précision des détails d'une user story. (Student, Teacher, etc.).
-* Montrer les détails d'une story, avant de montrer les tâches.
