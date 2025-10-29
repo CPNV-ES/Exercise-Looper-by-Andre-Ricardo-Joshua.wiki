@@ -1,6 +1,6 @@
 Pour le sprint 1, nous avons mis en place les pages statiques ainsi que l'apparence global du site afin qu'il soit le plus semblable à celui fourni en exemple.
 
-### Rétrospective :
+## Rétrospective :
 * Utiliser d'avantages IceScrum. développer d'avantages nos tâches ainsi que nos tests dans les users stories. Et maintenir à jour nos tâches
 * Réaliser plus de commit et éviter de commit énormément de code en une fois.
 * Réaliser un commit unique pour chaque ajout de libraire.
