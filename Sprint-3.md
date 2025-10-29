@@ -26,3 +26,6 @@ Un étudiant doit être capable de répondre à un exercice et de remplir les qu
 
 ## Rétrospective :
 
+* Faire la rétrospective avant la review.
+* Utiliser d'avantages IceScrum durant les sprint et non uniquement au début ou à la fin
+* La personne qui a coder une features ne doit pas être celle qui la test. Une autre personne doit la tester avec les tests de la story à côté pour valider.
