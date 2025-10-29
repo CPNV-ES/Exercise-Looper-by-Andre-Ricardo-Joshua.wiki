@@ -20,5 +20,9 @@ Un étudiant doit être capable de répondre à un exercice et de remplir les qu
 
 ## Review de Sprint :
 
+* Expliquer d'avantages les tests. Expliquer exactement se qui se passe quand et à quelle moment. Chaque comportement doit faire l'objet d'un test.
+* Si un test dépend de la réussite d'un autre test, le mentionner dans le *Given* et dire de quelle tâche elle dépend.
+* Ajouter plusieurs *Given* et *Then* dans un test si nécessaires.
+
 ## Rétrospective :
 
