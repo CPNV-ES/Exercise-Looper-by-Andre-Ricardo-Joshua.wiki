@@ -13,7 +13,7 @@ Pouvoir créer des exercices contenant une ou plusieurs questions.
 * Pour les users stories, si 2 entités peuvent effectuer une action, ne mettre que l'entité qui possède le moins de droit dans les détail de la story
 * Montrer les détails de la user story avant de montrer les tâches au client.
 * Ajouter la navigation de la navbar dans la DoD.
-* Modifier le système des exercices (Titre de l'exercice obligatoire avec minimum 4 caractères.
+* Modifier le système des exercices (Titre de l'exercice obligatoire avec minimum 4 caractères).
 * Pousser d'avantage les tests de navigation pour les ajouter aux tests des users stories.
 (Garder les ENUM dans la DB ?)
 * Réaliser un seeder pour avoir les mêmes données lors d'un test sur un autre poste de travail.
