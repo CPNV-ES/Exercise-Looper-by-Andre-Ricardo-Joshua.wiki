@@ -28,3 +28,4 @@ Un étudiant doit être capable de répondre à un exercice et de remplir les qu
 
 * Utiliser d'avantages IceScrum durant les sprint et non uniquement au début ou à la fin
 * La personne qui a codé une feature ne doit pas être celle qui la test. Une autre personne doit la tester avec les tests de la story à côté pour la valider.
+* Lors de la réalisation du test, vérifier également comment est-ce que le test est écrit et le modifier si nécessaire.
