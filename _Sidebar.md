@@ -7,7 +7,7 @@
   * [T1 - Sprint 0][sprint0]
   * [T1 - Sprint 1][sprint1]
   * [T1 - Sprint 2][sprint2]
-  * [T1 - Sprint 3][sprint6]
+  * [T1 - Sprint 3][sprint3]
   * [T2 - Sprint 1][sprint4]
   * [T2 - Sprint 2][sprint5]
   * [T2 - Sprint 3][sprint6]
