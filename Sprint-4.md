@@ -1,7 +1,7 @@
-# Objectif :
+## Objectif :
 Un étudiant doit être capable de répondre à un exercice et de remplir les questions qui y figurent.
 
-## # DoD Client :
+## DoD Client :
 Toutes les page doivent être responsive.
 Le site doit avoir globalement les mêmes visuels que le template/exemple.
 Le site doit avoir les mêmes éléments demandé.
