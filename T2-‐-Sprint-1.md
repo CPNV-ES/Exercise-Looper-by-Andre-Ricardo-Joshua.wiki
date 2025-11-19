@@ -21,7 +21,7 @@ Le code ainsi que les commentaires sont réalisé en anglais.
 - Le titre dans la page "Manage an exercise" ne doit pas être dans le header.
 - La disposition des icons ne sont pas identique à celle du site d'exemple pour la page "Manage an exercise".
 - Afficher un message d'information pour l'utilisateur s'il créé une question sans titre lors de la création d'un exercice.
-- Créer une user story pour vérifier la bonne responsivité, la charte graphique, la disposition des boutons et les mêmes couleurs.
+- Créer une user story pour vérifier la bonne responsivité, la charte graphique, la disposition des boutons et les mêmes couleurs. Vérifier la DoD si elle est respectée
 
 ## Rétrospective :
 
