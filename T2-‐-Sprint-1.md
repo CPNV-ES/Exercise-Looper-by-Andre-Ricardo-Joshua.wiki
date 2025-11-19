@@ -18,3 +18,11 @@ Le code ainsi que les commentaires sont réalisé en anglais.
 ## Review de Sprint :
 
 ## Rétrospective :
+
+- La mise en place des pull requests se sont bien passé. Nous avons eu la validation du code reviewer (monsieur Ithurbide) pour notre pull request.
+- Joshua Surico a endossé le rôle de Scrum Master pour ce sprint et tout c'est bien passé. Tout le monde a été content du déroulement du sprint.
+- Nous avons pu mettre en pratique nos idées pour la validation des tests. La personne qui a codé une feature ne doit pas être celle qui la teste.
+- Nous avons regardé plus régulièrement iceScrum durant le sprint, et nous avons également pris une marge de temps pour la création des stories, des tests et des task avant le prochain sprint planning.
+- Nous avons également réalisé la rétrospective du sprint 2 T2 avant la review de sprint avec le PO.
+- Une meilleur répartition des tâches, surtout pour la partie de la réalisation de code.
+- Création d'une branch, même quand il d'agit d'un petit chagement. Un pull request reste nécessaire même dans ces cas de figure.
