@@ -17,6 +17,8 @@ Le code ainsi que les commentaires sont réalisé en anglais.
 
 ## Review de Sprint :
 
+- Les task doivent être expliqué dans IceScrum comme si on l'expliquait en anglais métieret non pour un développeur.
+
 ## Rétrospective :
 
 - La mise en place des pull requests se sont bien passé. Nous avons eu la validation du code reviewer (monsieur Ithurbide) pour notre pull request.
