@@ -16,10 +16,10 @@
 [inst-manual]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Installation-manual
 [util-manual]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Utilisation-manual
 [doc-frame]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Custom%E2%80%90Routing%E2%80%90System
-[sprint0]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-0
+[sprint0]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T1-%E2%80%90-Sprint-0
 [sprint1]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T1-%E2%80%90-Sprint-1
-[sprint2]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-2
-[sprint3]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-3
-[sprint4]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-4
+[sprint2]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T1-%E2%80%90-Sprint-2
+[sprint3]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T2-%E2%80%90-Sprint-1
+[sprint4]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T2-%E2%80%90-Sprint-2
 [sprint5]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-5
 [sprint6]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-6
