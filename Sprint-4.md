@@ -13,3 +13,7 @@ Le code doit être revue pas les membres de l'équipe lors d'un commit.
 Le code PHP doit respecter la convention PSR-2.
 Respect des conventions de commits 1.0.0
 Le code ainsi que les commentaires sont réalisé en anglais.
+
+## Review Sprint
+
+## Retrospectiv sprint
