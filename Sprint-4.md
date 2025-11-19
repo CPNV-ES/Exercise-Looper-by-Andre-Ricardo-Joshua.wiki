@@ -1,5 +1,6 @@
 ## Objectif :
-La page "manage an exercise" doit afficher tous les exercices dans la bonne colonne. Les boutons pour passer une question en "answering" ou en "closed" doivent également fonctionner
+- La page "manage an exercise" doit afficher tous les exercices dans les bonnes colonnes. Les boutons pour passer une question en status "answering" ou en "closed" doivent également fonctionner.
+- Avant la création d'un exercice, une vérification est faîtes pour savoir si le titre de l'exercice contient au minimum 4 caractères. Une contraint doit également être mise en place pour vérifier si l'exercice contient au minimum une question avant de le passer en "complete and be read for answers".
 
 ## DoD Client :
 Toutes les page doivent être responsive.
