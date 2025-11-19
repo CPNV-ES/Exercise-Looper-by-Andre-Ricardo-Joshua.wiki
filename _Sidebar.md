@@ -4,12 +4,12 @@
 * [Utilisation manual][util-manual]
 * [Doc Custom Routing framework][doc-frame]
 * [Sprints][sprints]
-  * [Sprint 0][sprint0]
-  * [Sprint 1][sprint1]
-  * [Sprint 2][sprint2]
-  * [Sprint 3][sprint3]
-  * [Sprint 4][sprint4]
-  * [Sprint 5][sprint5]
+  * [T1 - Sprint 0][sprint0]
+  * [T1 - Sprint 1][sprint1]
+  * [T1 - Sprint 2][sprint2]
+  * [T2 - Sprint 1][sprint3]
+  * [T2 - Sprint 2][sprint4]
+  * [T2 - Sprint 3][sprint5]
 
 [home]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Home
 [sprints]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint
