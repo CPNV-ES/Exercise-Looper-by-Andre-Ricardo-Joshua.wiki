@@ -14,6 +14,6 @@ Le code PHP doit respecter la convention PSR-2.
 Respect des conventions de commits 1.0.0
 Le code ainsi que les commentaires sont réalisé en anglais.
 
-## Review Sprint
+## Review de Sprint
 
-## Retrospectiv sprint
+## Rétrospective
