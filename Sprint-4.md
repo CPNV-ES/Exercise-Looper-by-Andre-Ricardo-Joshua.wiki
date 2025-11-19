@@ -1,5 +1,5 @@
 ## Objectif :
-Un étudiant doit être capable de répondre à un exercice et de remplir les questions qui y figurent.
+La page "manage an exercise" doit afficher tous les exercices dans la bonne colonne. Les boutons pour passer une question en "answering" ou en "closed" doivent également fonctionner
 
 ## DoD Client :
 Toutes les page doivent être responsive.
