@@ -21,5 +21,5 @@
 [sprint2]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T1-%E2%80%90-Sprint-2
 [sprint3]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T2-%E2%80%90-Sprint-1
 [sprint4]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T2-%E2%80%90-Sprint-2
-[sprint5]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-5
+[sprint5]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T2-%E2%80%90-Sprint-3
 [sprint6]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint-6
