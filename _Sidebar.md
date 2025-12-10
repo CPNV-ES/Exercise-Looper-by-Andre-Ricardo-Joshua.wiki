@@ -1,7 +1,6 @@
 # My menu
 * [Home][home]
 * [Installation manual][inst-manual]
-* [Utilisation manual][util-manual]
 * [Doc Custom Routing framework][doc-frame]
 * [Sprints][sprints]
   * [T1 - Sprint 0][t1sprint0]
