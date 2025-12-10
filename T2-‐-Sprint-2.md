@@ -16,3 +16,11 @@ Le code ainsi que les commentaires sont réalisé en anglais.
 ## Review de Sprint :
 
 ## Rétrospective :
+Oubli de fixer un rendez-vous pour clôturer le T2 Sprint 2
+Temps mis à disposition pour avancer dans le projet (portes ouvertes le 30 Novembre) inutile
+Sous-évaluation de la User Story "Show results of an exercise" (délai short)
+ 
+Plus de PR (Pull-Request) appliquées lors du Sprint
+Dynamique de travail avec Git accrue
+
+Dynamique de travail avec Scrum à revoir
