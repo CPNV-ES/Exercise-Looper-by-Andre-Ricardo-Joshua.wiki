@@ -1,6 +1,7 @@
 # My menu
 * [Home][home]
 * [Installation manual][inst-manual]
+* [Conceptual and Logic model][concept-logic]
 * [Doc Custom Routing framework][doc-frame]
 * [Sprints][sprints]
   * [T1 - Sprint 0][t1sprint0]
@@ -11,6 +12,7 @@
   * [T2 - Sprint 2][t2sprint2]
 
 [home]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Home
+[concept-logic] : https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/MCD---MLD
 [sprints]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint
 [inst-manual]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Installation-manual
 [doc-frame]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Custom%E2%80%90Routing%E2%80%90System
