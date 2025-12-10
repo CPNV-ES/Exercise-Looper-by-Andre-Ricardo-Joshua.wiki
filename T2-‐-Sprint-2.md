@@ -14,6 +14,12 @@ Respect des conventions de commits 1.0.0
 Le code ainsi que les commentaires sont réalisé en anglais.
 
 ## Review de Sprint :
+icon chat buble doit être caché si pas de field
+link in closed column in page result not correct.
+
+!! RESPONSIVE !!
+page manage centrer en mode phone
+revoir toute les page en mode iPad car tout trop petit
 
 ## Rétrospective :
 - Oubli de fixer un rendez-vous pour clôturer le T2 Sprint 2
