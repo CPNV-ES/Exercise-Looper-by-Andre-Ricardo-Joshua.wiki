@@ -17,5 +17,6 @@ Le code ainsi que les commentaires sont réalisé en anglais.
 
 
 ## Rétrospective :
-- Plus de PR (Pull-Request) appliquées lors du Sprint
-- Bonne dynamique de travail avec Git et Scrum
+Plus de PR (Pull-Request) appliquées lors du Sprint.
+Bonne dynamique de travail avec Git et Scrum.
+Vitesse de travail améliorée.
