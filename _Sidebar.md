@@ -10,6 +10,7 @@
   * [T1 - Sprint 3][t1sprint3]
   * [T2 - Sprint 1][t2sprint1]
   * [T2 - Sprint 2][t2sprint2]
+  * [T2 - Sprint 3][t2sprint3]
 
 [home]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Home
 [sprints]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/Sprint
@@ -22,3 +23,4 @@
 [t1sprint3]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T1-%E2%80%90-Sprint-3
 [t2sprint1]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T2-%E2%80%90-Sprint-1
 [t2sprint2]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T2-%E2%80%90-Sprint-2
+[t2sprint3]: https://github.com/CPNV-ES/Exercise-Looper-by-Andre-Ricardo-Joshua/wiki/T2-%E2%80%90-Sprint-3
